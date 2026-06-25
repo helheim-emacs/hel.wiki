@@ -5,6 +5,11 @@ Welcome to the Hel wiki!
 This section describes how to extend [[https://github.com/Multirious/zsh-helix-mode][zsh-helix-mode]] to mimic Hel keys that
 extends the default Helix keys.
 
+#+begin_src zsh
+# C-; — flip selection (native M-;)
+bindkey -M hxnor '\e[59;5u' zhm_flip_selections
+#+end_src
+
 ** Duplicate =mi= keys under =m= prefix
 
 #+begin_src zsh
